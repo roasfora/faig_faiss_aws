@@ -1,10 +1,17 @@
 .venv/
 __pycache__/
 *.pyc
+
+# generated indices/data
 src/data/
 src/data_simple/
 *.faiss
 *.jsonl
+
+# env files
 .env
 .env.*
 !*.env.example
+
+# temp backup
+src_backup/
